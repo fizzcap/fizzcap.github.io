@@ -7,13 +7,15 @@ h1,h2,h3,.ad{font-family:Baslik,Arial,sans-serif;font-weight:800;line-height:1.1
 a{color:var(--sari)}a:focus-visible,button:focus-visible{outline:3px solid var(--sari);outline-offset:3px}
 img{display:block;max-width:100%;height:auto}
 .ic{width:min(1120px,100% - 40px);margin-inline:auto}
-html[lang=tr] [data-d=en],html[lang=en] [data-d=tr]{display:none!important}
+/* yazı tipinde bu dillerin harfleri yok: karışmasın, hepsi sistem yazısı */
+html:is([data-dil=uk],[data-dil=vi],[data-dil=ar],[data-dil=ja],[data-dil=ko],[data-dil=zh]) :is(body,h1,h2,h3,.ad,.cikis,.dil,.marka){font-family:"Segoe UI",Roboto,"Noto Sans","Hiragino Sans","Yu Gothic UI","Malgun Gothic","Microsoft JhengHei",Arial,sans-serif}
 
 .ust{position:absolute;inset:0 0 auto;z-index:2;padding:18px 0}
 .ust .ic{display:flex;justify-content:space-between;align-items:center}
 .marka{display:flex;align-items:center;gap:10px;font:800 20px Baslik,Arial,sans-serif;color:var(--yazi);text-decoration:none}
 .marka img{width:38px}
 .dil{font:800 16px Baslik,Arial,sans-serif;color:var(--yazi);background:var(--koyu);border:2px solid var(--kenar);padding:10px 16px;cursor:pointer}
+select.dil{appearance:auto;max-width:170px}
 .dil:hover{background:var(--panel)}
 
 .sahne{position:relative;min-height:min(860px,100svh);background:url(img/lobi.webp) center/cover;display:flex;flex-direction:column;align-items:center;justify-content:space-between;padding-top:92px;overflow:hidden}
