@@ -1,0 +1,67 @@
+@font-face{font-family:Baslik;src:url(baslik2.otf);font-display:swap}
+@font-face{font-family:Metin;src:url(metin2.otf);font-display:swap}
+:root{--ink:#0e0c0d;--gece:#131b25;--koyu:#1c2836;--panel:#2b3a4c;--kenar:#7f97b0;--sari:#ffb52e;--yazi:#fbf5e8;--soluk:#b4c0cc;--tahta:#7a4a2c}
+*{box-sizing:border-box;margin:0}
+body{background:var(--gece);color:var(--yazi);font:400 18px/1.55 Metin,Arial,sans-serif}
+h1,h2,h3,.ad{font-family:Baslik,Arial,sans-serif;font-weight:800;line-height:1.1;text-wrap:balance}
+a{color:var(--sari)}a:focus-visible,button:focus-visible{outline:3px solid var(--sari);outline-offset:3px}
+img{display:block;max-width:100%;height:auto}
+.ic{width:min(1120px,100% - 40px);margin-inline:auto}
+html[lang=tr] [data-d=en],html[lang=en] [data-d=tr]{display:none!important}
+
+.ust{position:absolute;inset:0 0 auto;z-index:2;padding:18px 0}
+.ust .ic{display:flex;justify-content:space-between;align-items:center}
+.marka{display:flex;align-items:center;gap:10px;font:800 20px Baslik,Arial,sans-serif;color:var(--yazi);text-decoration:none}
+.marka img{width:38px}
+.dil{font:800 16px Baslik,Arial,sans-serif;color:var(--yazi);background:var(--koyu);border:2px solid var(--kenar);padding:10px 16px;cursor:pointer}
+.dil:hover{background:var(--panel)}
+
+.sahne{position:relative;min-height:min(860px,100svh);background:url(img/lobi.webp) center/cover;display:flex;flex-direction:column;align-items:center;justify-content:space-between;padding-top:92px;overflow:hidden}
+.sahne::before{content:"";position:absolute;inset:0;background:rgb(6 18 32/.34)}
+.sahne>*{position:relative}
+.giris{text-align:center;padding-inline:20px}
+.giris img{width:min(430px,72vw);margin:0 auto 22px}
+.giris h1{font-size:clamp(25px,3.4vw,38px);text-shadow:0 3px 0 var(--ink)}
+.cikis{display:inline-block;margin-top:20px;background:var(--sari);color:var(--ink);font:800 20px Baslik,Arial,sans-serif;padding:14px 26px;border:3px solid var(--ink);box-shadow:0 5px 0 var(--ink)}
+.ekip{display:flex;align-items:flex-end;justify-content:center;width:min(1240px,100%);padding:26px 10px 24px}
+.ekip img{flex:0 1 auto;min-width:0;width:12.4%;margin-inline:-.5%;filter:drop-shadow(0 12px 5px rgb(0 0 0/.45))}
+.ekip img[src*=tetsu]{width:10%}.ekip img[src*=otto]{width:11%}.ekip img[src*=miko],.ekip img[src*=olga]{width:13.4%}
+
+section{padding:88px 0 0}
+h2{font-size:clamp(30px,4vw,46px)}
+.alt{color:var(--soluk);max-width:58ch;margin-top:12px}
+.raf{display:flex;flex-wrap:wrap;justify-content:center;margin-top:44px}.raf figure{width:33.33%}
+.raf figure{display:flex;flex-direction:column}
+.raf .yer{height:270px;display:flex;align-items:flex-end;justify-content:center;border-bottom:18px solid var(--tahta);box-shadow:0 6px 0 #4a2a18}
+.raf img{max-height:250px;width:auto;max-width:88%}
+.raf figcaption{padding:26px 20px 46px;text-align:center}
+.ad{font-size:27px;color:var(--sari)}
+.esya{color:var(--soluk);font-size:16px}
+.soz{margin-top:6px;font-size:19px}
+
+.mac{display:grid;grid-template-columns:minmax(0,1fr);gap:28px}
+.cerceve{border:3px solid var(--kenar);background:var(--ink)}
+.iki{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.iki h3{font-size:25px;margin:18px 0 6px}
+.iki p{color:var(--soluk)}
+
+footer{margin-top:96px;background:var(--koyu);border-top:3px solid var(--panel);padding:34px 0}
+footer .ic{display:flex;flex-wrap:wrap;gap:14px 34px;align-items:center}
+footer .marka{margin-right:auto}
+footer a:not(.marka){padding:8px 0}
+
+.metin{max-width:720px;padding:120px 0 0}
+.metin h1{font-size:clamp(28px,4vw,40px);margin-bottom:18px}
+.metin p,.metin ul{margin-top:16px}.metin li{margin-top:8px}
+
+@media(max-width:760px){
+ body{font-size:17px}
+ .sahne{min-height:min(720px,92svh)}
+ .ekip{flex-wrap:wrap;row-gap:4px;padding-bottom:18px}
+ .ekip img[src]{width:20%;max-height:100px;object-fit:contain;object-position:bottom;margin-inline:-1%}
+ .raf figure{width:50%}
+ .raf .yer{height:178px;border-bottom-width:14px}.raf img{max-height:164px}
+ .raf figcaption{padding:20px 8px 34px}.ad{font-size:22px}.soz{font-size:16px}
+ .iki{grid-template-columns:minmax(0,1fr)}
+ section{padding-top:64px}
+}
